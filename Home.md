@@ -1,6 +1,6 @@
 # Milestones
 
-1. Test the original SegNet on CityScape dataset.
+1. Test the original Jetson's implementation of SegNet on CityScape dataset.
 * (Done) Accuracy: mIoU on val/munster: ~29.3%
 * (Done) Efficiency: ~250ms per frame
 
